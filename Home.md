@@ -20,15 +20,12 @@ This fork of the plugin by Nao Tokui provides functionality to overlay binary an
 
 #### ToDo
 
-- [x] Check why the last version opens in Ableton as audio instead of MIDI instrument -> This feature is controlled with the MaxMSP Project Inspector
 
-- [ ] For some reason, tfjs_binding.node for MaxMSP must under folder `napi-v5`, while for M4L should be under `napi-v3`
 
-- [ ] Plugin does not start at 1.1.0 when play back. Therefore, out of sync w/Ableton. -> I created a `RST` button the performer can press, a much better solution would be to have the plugin synchronized to Ableton transport somehow.
 
 - [ ] Change `Shuffle` to `0`. Currently it says `0` but it is still valued `0.10`. Check it `grid_offset exhibits the same behaviour`.
 
-- [ ] Implement more bars with double/triplet meter.
+
 
 
 
