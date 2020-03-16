@@ -23,11 +23,6 @@ This fork of the plugin by Nao Tokui provides functionality to overlay binary an
 
 
 
-- [ ] Change `Shuffle` to `0`. Currently it says `0` but it is still valued `0.10`. Check it `grid_offset exhibits the same behaviour`.
-
-
-
-
 
 
 
