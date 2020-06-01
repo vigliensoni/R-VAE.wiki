@@ -18,7 +18,8 @@ This fork of the plugin by Nao Tokui provides functionality to overlay binary an
         const unit = (60.0 / tempo) / 12.0; // the duration of 16th note
     ```
 
-
+#### Messages
+- `utils.log_status` prints to little black box inside Max patch. Good for fast feedback to user.
 
 
 
