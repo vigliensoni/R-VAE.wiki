@@ -19,7 +19,8 @@ This fork of the plugin by Nao Tokui provides functionality to overlay binary an
     ```
 
 #### Messages
-- `utils.log_status` prints to little black box inside Max patch. Good for fast feedback to user.
+- `utils.post` prints to Max console 
+- `utils.log_status` prints to the little black box inside Max patch. Good for fast feedback to the user.
 
 
 
