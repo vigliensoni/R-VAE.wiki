@@ -8,7 +8,7 @@ This fork of the plugin by Nao Tokui provides functionality to overlay binary an
 - `const LOOP_DURATION` controls the duration of the generated patterns
 
 
-- `Max.addHandler` can be used to print things into Max console
+- `Max.addHandler` is used to interface Max and Node.
 
 #### Data Structure
 - [ ] Change the data structure from 4 to 24 ppqn, that is 16 to 96 ppm (pulses per measure) -> This is now actually working. Things I changed:
